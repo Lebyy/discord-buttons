@@ -3,8 +3,8 @@
   <img src="assets/banner.svg" alt="discord-buttons banner: a small framework for adding buttons to discord.js" width="100%">
 </p>
 <p align="center">
-  <a href="https://www.npmjs.com/package/discord-buttons">
-    <img alt="Version" src="https://img.shields.io/npm/v/discord-buttons.svg?style=for-the-badge">
+  <a href="https://registry.npmjs.org/discord-buttons">
+    <img alt="npm version" src="https://img.shields.io/npm/v/discord-buttons.svg?style=for-the-badge">
   </a>
   <a href="https://discord-buttons.js.org/">
     <img alt="Documentation" src="https://img.shields.io/badge/documentation-yes-brightgreen.svg?style=for-the-badge">
@@ -12,6 +12,12 @@
   <a href="https://github.com/Lebyy/discord-buttons/blob/main/LICENSE">
     <img alt="License: Apache 2.0" src="https://img.shields.io/github/license/Lebyy/discord-buttons?style=for-the-badge">
   </a>
+</p>
+
+## How it works
+
+<p align="center">
+  <img src="assets/flow.svg" alt="Flow: attach discord-buttons to a discord.js client, build MessageButton and MessageActionRow components, send them with a message, and handle clickButton events." width="100%">
 </p>
 
 ## What is discord-buttons?
@@ -29,7 +35,7 @@
 
 - [Documentation](https://discord-buttons.js.org/)
 - [Support](https://discord.gg/5JtyYqW)
-- [NPM](https://www.npmjs.com/package/discord-buttons)
+- [npm registry](https://registry.npmjs.org/discord-buttons)
 
 ## Install
 

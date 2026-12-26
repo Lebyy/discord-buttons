@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="240" viewBox="0 0 1080 240" role="img" aria-labelledby="title desc">
+  <title id="title">discord-buttons flow</title>
+  <desc id="desc">Attach discord-buttons to a discord.js client, build MessageButton and MessageActionRow components, send them with a message, and handle clickButton events.</desc>
+  <rect width="1080" height="240" rx="22" fill="#0b1220"/>
+  <rect x="1" y="1" width="1078" height="238" rx="21" fill="none" stroke="#94a3b8" stroke-opacity="0.32" stroke-width="2"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <g transform="translate(38 54)"><rect width="225" height="132" rx="18" fill="#111c35" stroke="#60a5fa" stroke-opacity="0.55"/><text x="18" y="36" fill="#f8fafc" font-size="17" font-weight="700">Attach</text><text x="18" y="66" fill="#cbd5e1" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">require('discord-buttons')(client)</text><text x="18" y="88" fill="#94a3b8" font-size="12">discord.js client</text></g>
+    <path d="M270 120 H289" stroke="#60a5fa" stroke-width="2.5"/><path d="M283 113 L290 120 L283 127" fill="none" stroke="#60a5fa" stroke-width="2.5"/>
+    <g transform="translate(297 54)"><rect width="225" height="132" rx="18" fill="#111c35" stroke="#60a5fa" stroke-opacity="0.55"/><text x="18" y="36" fill="#f8fafc" font-size="17" font-weight="700">Build buttons</text><text x="18" y="66" fill="#cbd5e1" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">new MessageButton()</text><text x="18" y="88" fill="#94a3b8" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">new MessageActionRow()</text></g>
+    <path d="M529 120 H548" stroke="#60a5fa" stroke-width="2.5"/><path d="M542 113 L549 120 L542 127" fill="none" stroke="#60a5fa" stroke-width="2.5"/>
+    <g transform="translate(556 54)"><rect width="225" height="132" rx="18" fill="#111c35" stroke="#a78bfa" stroke-opacity="0.6"/><text x="18" y="36" fill="#f8fafc" font-size="17" font-weight="700">Send</text><text x="18" y="66" fill="#cbd5e1" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">message.channel.send(</text><text x="18" y="88" fill="#94a3b8" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">{ component: row })</text></g>
+    <path d="M788 120 H807" stroke="#60a5fa" stroke-width="2.5"/><path d="M801 113 L808 120 L801 127" fill="none" stroke="#60a5fa" stroke-width="2.5"/>
+    <g transform="translate(815 54)"><rect width="225" height="132" rx="18" fill="#111c35" stroke="#86efac" stroke-opacity="0.6"/><text x="18" y="36" fill="#f8fafc" font-size="17" font-weight="700">Handle clicks</text><text x="18" y="66" fill="#cbd5e1" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">client.on('clickButton')</text><text x="18" y="88" fill="#94a3b8" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">button.reply.send(...)</text></g>
+  </g>
+</svg>
